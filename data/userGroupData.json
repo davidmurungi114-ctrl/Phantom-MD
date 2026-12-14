@@ -1,18 +1,9 @@
 {
   "users": [],
   "groups": [],
-  "antilink": {
-    "120363413012954065@g.us": {
-      "enabled": true,
-      "action": "delete"
-    }
-  },
+  "antilink": {},
   "antibadword": {},
-  "warnings": {
-    "120363413012954065@g.us": {
-      "124176950153402@lid": 1
-    }
-  },
+  "warnings": {},
   "sudo": [],
   "welcome": {},
   "goodbye": {},
