@@ -5,7 +5,7 @@ const crypto = require('crypto');
 const os = require('os');
 const readline = require('readline');
 const root = path.resolve(__dirname, '..');
-const keyDir = path.join(os.homedir(), '.phantom-md-signing');
+const keyDir = path.join(os.homedir(), '.christmas-md-signing');
 const keyPath = path.join(keyDir, 'developer-private.pem');
 const publicPath = path.join(root, 'lib', 'developerPublicKey.js');
 const dataPath = path.join(root, 'lib', 'developer.js');
@@ -26,7 +26,7 @@ async function main() {
   const publicKey = crypto.createPublicKey(privateKey).export({ type: 'spki', format: 'pem' });
   const publicSource = `'use strict';\nmodule.exports = ${JSON.stringify(publicKey)};\n`;
   if (fs.existsSync(publicPath) && fs.readFileSync(publicPath, 'utf8').replace(/\r\n/g, '\n') !== publicSource) throw Error('Public key mismatch. Restore the official key before signing.');
-  const bytes = Buffer.from(JSON.stringify({ project: 'Phantom-MD', name, number }));
+  const bytes = Buffer.from(JSON.stringify({ project: 'CHRISTMAS-MD', name, number }));
   const signature = crypto.sign(null, bytes, privateKey).toString('base64');
   const payload = bytes.toString('base64');
   fs.mkdirSync(path.dirname(publicPath), { recursive: true });
