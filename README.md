@@ -1,15 +1,18 @@
-# 👻 PHANTOM-MD
+# 🎄 CHRISTMAS-MD
 
 This is a WhatsApp bot built using the Baileys library for group management, including features like tagging all members, muting/unmuting, and many more. It's designed to help admins efficiently manage WhatsApp groups.
 
+Created by PROFESSOR COOLGUY
+Owner: 256743647989
+
 <div align="center"> 
   <a href="https://git.io/typing-svg"> 
-    <img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=33ff00&center=true&width=910&height=100&lines=PHANTOM-MD;Multi+Device+WhatsApp+Bot;Smart+Fast+Powerful" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=33ff00&center=true&width=910&height=100&lines=CHRISTMAS-MD;Multi+Device+WhatsApp+Bot;Smart+Fast+Powerful;Created+by+PROFESSOR+COOLGUY" alt="Typing SVG" />
   </a> 
 </div> 
 
 <div align="center"> 
-  <img src="https://github.com/PhantomMD-Dev/Phantom-MD/blob/main/assets/bot_image.png" alt="Phantom-MD" height="300"> 
+  <img src="https://files.catbox.moe/wpgbk8.jpg" alt="CHRISTMAS-MD" height="300"> 
 </div>
 
 ---
@@ -18,10 +21,10 @@ This is a WhatsApp bot built using the Baileys library for group management, inc
 
 ### Step 1: Fork the Repository
 
-Click the button below to fork the Phantom-MD repository to your GitHub account:
+Click the button below to fork the CHRISTMAS-MD repository to your GitHub account:
 
 <div align="center">
-  <a href="https://github.com/PhantomMD-Dev/Phantom-MD/fork">
+  <a href="https://github.com/davidmurungi114-ctrl/CHRISTMAS-MD/fork">
     <img src="https://img.shields.io/badge/Fork-Repository-blue?style=for-the-badge" alt="Fork the repository"/>
   </a>
 </div>
@@ -37,7 +40,6 @@ Deploy the bot and easily connect it to your WhatsApp account by pair code. Clic
     <img src="https://img.shields.io/badge/GET%20PAIR%20CODE-Easy%20Method-ff4d4d?style=for-the-badge" alt="Generate Pair Code"/>
   </a>
 </div>
-
 
 ### After getting creds.json file, upload it to session folder
 
@@ -98,7 +100,7 @@ For further customization and setup guidance, click the button below:
 
 ## 📖 About
 
-Phantom-MD assists group admins by providing them with tools to efficiently manage large WhatsApp groups. The bot uses the Baileys library to interact with the WhatsApp Web API and supports multi-device features.
+CHRISTMAS-MD assists group admins by providing them with tools to efficiently manage large WhatsApp groups. The bot uses the Baileys library to interact with the WhatsApp Web API and supports multi-device features.
 
 It is lightweight and can be easily customized to add more commands as per your requirements. The bot runs in a Node.js environment and provides QR code-based authentication to link your WhatsApp account.
 
@@ -116,111 +118,5 @@ It is lightweight and can be easily customized to add more commands as per your 
 1. **Clone the repository:**
 
     ```bash
-    git clone https://github.com/PhantomMD-Dev/Phantom-MD.git
-    cd Phantom-MD
-    ```
-
-2. **Install the dependencies:**
-
-    ```bash
-    npm install
-    ```
-
-3. **Run the bot:**
-
-    ```bash
-    node index.js
-    ```
-
-4. **Scan the QR code:**
-
-    Once the bot starts, a QR code will appear in the terminal. Scan this QR code using the Linked Devices feature in WhatsApp to connect your WhatsApp account with the bot.
-
----
-
-
-## 📄 License
-
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT) - see the [LICENSE](https://github.com/PhantomMD-Dev/Phantom-MD/blob/main/LICENSE) file for details.
-
----
-
-## 🙌 Contributions
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/PhantomMD-Dev/Phantom-MD/issues).
-
----
-
-## 🌟 Show your support
-
-If you like this project, please give it a [⭐️ star on GitHub](https://github.com/PhantomMD-Dev/Phantom-MD)!
-
-
-## Credits
-
-- [Elvis](https://github.com/PhantomMD-Dev)
-- [Baileys](https://github.com/adiwajshing/Baileys)
-- [Elvis](https://github.com/PhantomMD-Dev) for pair code
-
----
-
-## ⚠️ Important Warning
-
-**Note:** This bot is created for educational purposes only. This is NOT an official WhatsApp bot. Using this bot may lead to your WhatsApp account being banned. Use it at your own risk. The developers will not be responsible for any consequences or account bans that may occur while using this bot.
-
-## 📝 Legal
-
-- This project is not affiliated with, authorized, maintained, sponsored or endorsed by WhatsApp or any of its affiliates or subsidiaries.
-- This is an independent and unofficial software. Use at your own risk.
-- Do not spam people with this bot.
-- Do not use this bot to send bulk messages or for illegal purposes.
-- The developers assume no liability and are not responsible for any misuse or damage caused by this program.
-
-### License
-This project is licensed under the MIT License. However, you must:
-- Use this software in compliance with all applicable laws and regulations
-- Include original license and copyright notices
-- Credit original authors
-- Not use for spam or malicious purposes
-
-## 📜 Copyright Notice
-
-Copyright (c) 2026 Elvis. All rights reserved.
-
-This project contains code from various open source projects:
-- Baileys (MIT License)
-- Other libraries as listed in package.json
-
-## Authentication import
-
-Phantom-MD supports either of these independent authentication methods:
-
-- **Complete `creds.json`:** place the downloaded `creds.json` bundle in `session/`. On startup, the bot expands its embedded Baileys credential and key files into the normal multi-file session layout.
-- **`SESSION_ID`:** set the complete value as the `SESSION_ID` environment variable. On startup, the bot restores its authentication files into `session/`.
-
-Use one method at a time. If both are configured, `SESSION_ID` takes precedence. Keep either credential private. If neither is present, the bot uses its existing `session/` directory and original pairing behavior.
-
-
-## Media downloads and status tools
-
-### Media download providers
-Phantom-MD uses the shared media engine for `.play`, `.song`, `.mp3`, `.ytmp3`, `.video`, `.ytmp4`, `.ytv`, and `.ytvid`.
-Audio and video downloads try the configured provider chain, validate returned URLs and media buffers, and use provider cooldowns before falling back.
-
-Copy `.env.example` to `.env` and adjust the provider keys if needed. The final fallback can use either:
-- An HTTPS remote downloader configured with `MEDIA_REMOTE_URL` and `MEDIA_REMOTE_KEY`; or
-- `yt-dlp` installed on the host and available in `PATH` (or set `MEDIA_YTDLP_PATH`).
-
-The local fallback is attempted by default. Set `MEDIA_YTDLP_ENABLED=0` to disable it. FFmpeg must also be installed for audio conversion and WhatsApp-compatible video conversion. Do not commit `.env` or session credentials.
-
-### Status commands
-- `.savestatus` — reply to a status and save it to the connected account's chat.
-- `.savestatus on` / `.savestatus off` — enable or disable rate-limited automatic status saving.
-- `.autostatus on` / `.autostatus off` — enable or disable automatic status views.
-- `.autostatus react on` / `.autostatus react off` — enable or disable status reactions.
-- `.autostatus react add ❤️ 😂 🔥` — customize the reaction emoji list.
-
-Automatic status saving is off by default. Status viewing remains enabled by the existing Phantom-MD setting. The first `.autostatus react on` automatically installs a safe default emoji list if none is configured.
-
-### Updating
-`.update` checks the PhantomMD-Dev/Phantom-MD GitHub main branch, validates downloaded files, stages changes, creates a local backup, and applies the update while preserving local owner settings and runtime data. Restart the process from the hosting panel unless `PHANTOM_UPDATE_AUTO_RESTART=1` is configured.
+    git clone https://github.com/davidmurungi114-ctrl/CHRISTMAS-MD.git
+    cd CHRISTMAS-MD
